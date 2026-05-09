@@ -1,5 +1,8 @@
 # ⚽ Football Prediction System
 
+## 🌐 Live Demo
+👉 [Click here to open the app](https://footballpredictionsystem-nwvdtuyecc4v3sctr2ne3k.streamlit.app/)
+
 A machine learning web app that predicts international football match outcomes and scorelines — built with **Python · Pandas · Scikit-learn · Streamlit**.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
